@@ -46,3 +46,7 @@ GridPasswordView  https://github.com/Jungerr/GridPasswordView
 [TimLiu-Android](https://github.com/Freelander/TimLiu-Android)
 
 Android 开源项目分类汇总 https://github.com/Trinea/android-open-project
+
+安卓资源库列表 http://app.memect.com/doc/android.html
+
+GitHub上最火的Android开源项目,所有开源项目都有详细资料和配套视频 https://github.com/open-android/Android
