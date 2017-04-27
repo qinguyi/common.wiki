@@ -50,3 +50,7 @@ Android 开源项目分类汇总 https://github.com/Trinea/android-open-project
 安卓资源库列表 http://app.memect.com/doc/android.html
 
 GitHub上最火的Android开源项目,所有开源项目都有详细资料和配套视频 https://github.com/open-android/Android
+
+awesome-github-vue https://github.com/opendigg/awesome-github-vue
+
+android-open-project-demo-master https://github.com/xulailing/android-open-project-demo-master
