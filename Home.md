@@ -30,4 +30,10 @@ github排名java：https://github.com/trending/java
 # UI：
 StikkyHeader 👍 https://github.com/carlonzo/StikkyHeader
 
+SlideDetailsLayout  https://github.com/cnbleu/SlideDetailsLayout
+
+android-iconify https://github.com/JoanZapata/android-iconify
+
+![](https://github.com/JoanZapata/android-iconify/blob/master/graphics/androids.png)
+
 [TimLiu-Android](https://github.com/Freelander/TimLiu-Android)
