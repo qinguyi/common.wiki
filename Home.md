@@ -54,6 +54,7 @@ GridPasswordView  https://github.com/Jungerr/GridPasswordView
 
 # 工具
 android-resource-remover https://github.com/KeepSafe/android-resource-remover
+[AndroidUtilCode](https://github.com/Blankj/AndroidUtilCode)
 # 项目
 ListenerMusicPlayer  https://github.com/hefuyicoder/ListenerMusicPlayer
 ![](https://github.com/hefuyicoder/ListenerMusicPlayer/blob/master/materials/2017-02-10%2018_14_47.gif)
